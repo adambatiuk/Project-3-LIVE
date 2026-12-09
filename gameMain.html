@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Game</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicons/favicon.ico" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/favicons/favicon-16x16.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/favicons/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="assets/favicons/site.webmanifest" />
+    <link rel="stylesheet" href="css/game.css" />
+    <!-- Google Fonts Ui font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Script hooking -->
+    <script src="javaScript/platforms.js" defer></script>
+    <script src="javaScript/gameLoop.js" defer></script>
+    <script src="javaScript/player.js" defer></script>
+    <script src="javaScript/enemy.js" defer></script>
+    <script src="javaScript/token.js" defer></script>
+    <script src="javaScript/door.js" defer></script>
+    <script src="javaScript/timer.js" defer></script>
+    <script src="javaScript/inputHandler.js" defer></script>
+  </head>
+
+  <body id="gameBody">
+    <!-- page content -->
+    <div id="gameContainer">
+      <canvas id="gameCanvas" width="320" height="180"></canvas>
+      <div id="timerContainer">
+        <p id="timer" role="timer" aria-live="polite">1:00</p>
+        <div id="timerChanges" aria-live="polite" hidden></div>
+      </div>
+      <p id="completedLevelsCounter" aria-live="polite">Completed Levels: 0</p>
+      <p id="tokenCounter" aria-label="Tokens remaining" aria-live="polite">
+        0
+      </p>
+    </div>
+    <div id="pauseMenu" class="pause-overlay" hidden>
+      <nav class="pause-panel" aria-label="Pause menu">
+        <h1 class="pause-menu-title">Paused</h1>
+        <button
+          type="button"
+          class="pause-menu-link"
+          onclick="
+            isPaused = false;
+            document.getElementById('pauseMenu').hidden = true;
+          "
+        >
+          Resume
+        </button>
+        <a class="pause-menu-link" href="gameMain.html">Restart</a>
+        <a class="pause-menu-link" href="index.html">Main Menu</a>
+        <a class="pause-menu-link" href="howToPlay.html">How To Play</a>
+        <a class="pause-menu-link" href="credits.html">Credits</a>
+      </nav>
+    </div>
+
+    <div id="gameOverMenu" class="gameOver-overlay" hidden>
+      <nav class="gameOver-panel" aria-label="Game Over menu">
+        <h1 class="gameOver-menu-title">Game Over</h1>
+        <p id="gameOverLevelCount">Completed Levels: 0</p>
+        <a class="gameOver-menu-link" href="gameMain.html">Restart</a>
+        <a class="gameOver-menu-link" href="index.html">Main Menu</a>
+      </nav>
+    </div>
+  </body>
+</html>

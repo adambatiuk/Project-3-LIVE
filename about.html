@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>About</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicons/favicon.ico" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/favicons/favicon-16x16.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/favicons/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="assets/favicons/site.webmanifest" />
+    <link rel="stylesheet" href="css/menu.css" />
+  </head>
+
+  <body id="menuBackground">
+    <!-- page content -->
+    <div id="menuContainer">
+      <button
+        id="menuButton"
+        type="button"
+        onclick="window.location.href = 'index.html'"
+      >
+        Go to Main Menu Page
+      </button>
+      <h1 id="menuH1">About</h1>
+      <h2 id="menuH2">Story</h2>
+      <p id="menuText">
+        In a world of dungeons and princesses, Mirabeth, the warrior princess,
+        wanted some practice in combat before the big war, therefore she decided
+        to visit the caves. There are massive enemies throwing boulders in those
+        caves, so it presents a great challenge. You play as Mirabeth,
+        collecting coins to reach the next level and defeating enemies. Try and
+        see how many levels you can reach before the timer runs out!
+      </p>
+      <br />
+      <h2 id="menuH2">Gameplay Design Choices</h2>
+      <p id="menuText">
+        We decided to tackle multiple environment requirement a bit
+        differently... At the start of every game the level is procedurally
+        generated. Platform locations are randomized in a way that ensures the
+        player can always reach the next platform. Enemies spawn on one or two
+        of these platforms and coins on the rest. One of three backgrounds are
+        chosen and a corresponding platform sprite is used. Finally, a main
+        colour and complementary colour are chosen to be used for the player,
+        enemies, coins, platforms, and the door. This happens every time the
+        player starts a new game and every time a new level is loaded.
+      </p>
+      <br />
+      <p id="menuText">
+        The player controls and movement mechanics are supposed to be simple and
+        snappy. Different control schemes were experimented with and the final
+        control scheme was chosen to be the most intuitive and easy to use.
+        Common platforming mechanics like jump buffering and coyote time where
+        added to make movement feel better. The hitboxes used to detect
+        different player actions where adjusted to improve game feel as well.
+      </p>
+      <br />
+      <h2 id="menuH2">UI Design Choices</h2>
+      <p id="menuText">
+        The ui uses a pixel font to match the style of the game. It is meant to
+        be simple and easy to read at a glance. Whenever there is a change made
+        to the amount of time left, there is a animated effect showing the
+        amount of change and visually showing if this was a positive of negative
+        change.
+      </p>
+      <img
+        id="menuImage"
+        src="assets/images/UIExample.png"
+        alt="example of UI in game"
+      />
+      <br />
+      <h2 id="menuH2">Visual Design Choices</h2>
+      <p id="menuText">
+        Sprites where drawn in a pixel art style directly inspired by the 8-bit
+        Castlevania games. All sprites where drawn with thick contrasting
+        outlines to help with this. all sprites but the player sprites where
+        made in black and white to alow JavaScript to tint them to the randomly
+        generated colours chosen at level creation. This was a challenge but it
+        creates a fun effect. Particles where added to connect certain actions
+        to the game world such as walking jumping and killing an enemy. There is
+        a lock on the door that only shows if not all the coins have been
+        collected.
+      </p>
+      <br />
+      <h2 id="menuH2">Audio Design Choices</h2>
+      <p id="menuText">
+        There are several sound effects that play on certain actions. These
+        sound effects where chosen for their 8-bit style as to match the visual
+        style of the game. The coin sound effects however are more interesting.
+        Depending on the amount of coins on a particular level, the game
+        generates a scale the plays a tone in incrementing octaves every time a
+        coin is collected. When the final coin is collected a chime plays
+        indicating the the next level is unlocked.
+      </p>
+    </div>
+  </body>
+</html>

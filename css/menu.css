@@ -1,0 +1,82 @@
+#menuButton {
+  box-sizing: border-box;
+  width: 300px;
+  padding: 8px 12px;
+  border: 0;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+#menuButton {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#startGameButton {
+  box-sizing: border-box;
+  width: 300px;
+  padding: 8px 12px;
+  border: 0;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 32px;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 100vh;
+}
+
+#menuBackground {
+  background-color: #222;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#menuContainer {
+  padding: 20px;
+}
+
+#menuText {
+  color: #fff;
+  font-size: 16px;
+}
+
+#menuH1 {
+  color: #fff;
+  font-size: 32px;
+}
+
+#menuH2 {
+  color: #fff;
+  font-size: 24px;
+}
+
+#menuImage {
+  max-width: 80%;
+  height: auto;
+}
+
+#menuButton:hover,
+#menuButton:focus-visible,
+#startGameButton:hover,
+#startGameButton:focus-visible {
+  background-color: #555;
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}

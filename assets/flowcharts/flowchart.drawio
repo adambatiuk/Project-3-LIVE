@@ -1,0 +1,16 @@
+<mxfile host="65bd71144e">
+    <diagram id="U64ASREHREGB2JThbdBF" name="Page-1">
+        <mxGraphModel dx="645" dy="547" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="HlGyrWpWTD5i-MPPRBJb-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Start" vertex="1">
+                    <mxGeometry height="30" width="120" x="280" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="HlGyrWpWTD5i-MPPRBJb-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="" vertex="1">
+                    <mxGeometry height="60" width="120" x="270" y="180" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
